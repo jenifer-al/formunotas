@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>FORMULARIO DE NOTAS</title>
+</head>
+
+    
+<body class="container w-4/5 mx-auto">
+  <h1 class="font-extrabold text-2xl  text-teal-600 mb-2  ">Ejercicios Entrada y Salida de Datos / Aritmética</h1>
+ 
+    <h2  class="font-extrabold text-xl text-teal-600 mb-2"  >Formulario</h2>
+    <div class="w-2/3">
+      <p class="flex mb-2">
+        <label class="flex-1 " for="notauno">Escribe la primera nota</label>
+        <input class="flex-1  border border-teal-500 rounded-md   text-teal-600 font-bold   " type="number" id="notauno">
+      </p>
+      <p class="flex mb-2">
+        <label class="flex-1" for="notados">Escribe la segunda nota</label>
+        <input class="flex-1 border border-teal-500 rounded-md   text-teal-600 font-bold "  type="number" id="notados">
+      </p>
+      
+        <p class="flex mb-2">
+        <label class="flex-1" for="notatres">Escribe la tercera nota</label>
+        <input class="flex-1  border border-teal-500 rounded-md   text-teal-600 font-bold   " type="number" id="notatres">
+      </p>
+      
+  
+    
+      <p><button  class="border-2 border-teal-500 rounded-md px-4 py-[0.5] my-1 " onclick="calcularpromedio()">Calcular promedio</button></p>
+
+     <p>El promedio es: <span id="resultado"></span></p>
+
+    </div>
+ 
+
+
+
+  <script src="js/app.js"></script>
+</body>
+
+
+
+
+</html>
